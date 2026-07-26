@@ -1,6 +1,6 @@
 # Hi 👋, I'm JIM
 
-### A budding Python developer
+### A budding student Learning AI.
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=JIM-hub0728" alt="JIM-hub0728" /></a> </p>
 
